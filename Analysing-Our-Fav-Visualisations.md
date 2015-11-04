@@ -13,6 +13,16 @@ This page stores all of the vis we saw and what we thought.
 #[http://www.afxvis.io/](http://www.afxvis.io/)
 
 > In early 2015, Aphex Twin began uploading rare and unreleased music to an anonymous Soundcloud account.
+
 > By late October he had uploaded 261 tracks, and a fan voting site had appeared to help Aphex Twin himself decide which tracks should get remastered and released traditionally. This visualisation plots fan votes against Soundcloud plays to create a new visual means to explore the archive. 
 
 **Zac's thoughts:** Looks like just a simple graph but it has actuall 4 dimensions of data. (agree with the [biggun](https://soundcloud.com/user18081971/28-organ) up to right too)
+
+#[New York Times (interactive)](http://www.nytimes.com/newsgraphics/2013/12/30/year-in-interactive-storytelling/)
+#[Guardian (interactive)](http://www.theguardian.com/interactive)
+
+> "One good place to get inspiration from would be the data visualization
+work done by many of the top web news organizations." - [Nick Colley](https://github.com/nickcolley)
+
+> "Guardian seems to be very data vis focused as opposed to NYT being more
+typography driven."
