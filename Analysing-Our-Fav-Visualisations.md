@@ -8,7 +8,7 @@ This page stores all of the vis we saw and what we thought.
 
 #[U.S. Gun Deaths (http://guns.periscopic.com/)](http://guns.periscopic.com/)
 
-**Zac's thoughts:** This one is what inspired the BOLIDES one above. Shows how to force a user to interpret to further a political angle. Has real emotion, something not achievable with a table of stats.
+**Zac's thoughts:** This one is what inspired the BOLIDES one above. Shows how to force a user to interpret a certain political angle through the way its presented. Has real emotion, something not achievable with a table of stats.
 
 #[http://www.afxvis.io/](http://www.afxvis.io/)
 
