@@ -9,5 +9,6 @@ With data visualisation it's easy to just map the fuck out of something and call
 
 ### Docs
 
-[Initial Research into Datasets](https://github.com/zaccolley/dtslmodtoomeytankboakes/wiki/Initial-Research-into-Datasets)
++ [Initial Research into Datasets](https://github.com/zaccolley/dtslmodtoomeytankboakes/wiki/Initial-Research-into-Datasets)
++ [Analysing Our Fav Visualisations](https://github.com/zaccolley/dtslmodtoomeytankboakes/wiki/Analysing-Our-Fav-Visualisations)
 
