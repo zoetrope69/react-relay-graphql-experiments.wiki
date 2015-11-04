@@ -1,3 +1,11 @@
+# Web Research
+## Sprint 1
+
 Figured this might be a good place to put our research. No idea so will test it out.
 
 I will be adding our initial research first for the 3 proposed topics for Friday the 6th.
+
+### _*THE NO MAP RULE*_
+
+With data visualisation it's easy to just map the fuck out of something and call it a day. So we've enforced a no map rule to try and get us to think outside of the... map. 
+
