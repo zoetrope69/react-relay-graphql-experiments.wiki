@@ -4,9 +4,10 @@ For the first sprint of the Web Res unit we have to visualise data.
 
 We started by throwing [together a filthy mindmap](https://coggle.it/diagram/VioOGDqTfDpGtJIY), then decided quickly on a few ideas of what to visualise.
 
-## University of Portsmouth PC Availbility Data
+## University of Portsmouth PC Availability Data
 
 Currently the University uses their data to display maps of what computers are available. The current problems that we initially discussed were:
+
 1. It only shows the present time (No room for historical data or prediction of future data)
 2. It is very literal, giving the user not much more information than just walking round the building it represents
 
