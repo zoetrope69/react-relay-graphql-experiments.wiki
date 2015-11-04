@@ -14,6 +14,9 @@ You'll find in the repo [a script](https://github.com/zaccolley/dtslmodtoomeytan
 
 For more advanced data we have contacted Amy [second name], part of IS for more granular data as the public API only shows totals not individual PCs.
 
+**Datasets:**
++ [Student Service Delivery API](http://ssd.api.port.ac.uk/)
+
 ## Animal GPS Data
 
 Found a dataset [called Movebank](https://www.movebank.org/panel_embedded_movebank_webapp), our first idea was pets such as kitty cats but on finding this there could be a lot more scope.
@@ -22,3 +25,11 @@ Obviously this is locational but it would be interesting to visualise this in ot
 
 Perhaps a cross section of this data and something else would be interesting.
 
+**Datasets:**
++ [Movebank (animals)](https://www.movebank.org/panel_embedded_movebank_webapp)
++ [OCEARCH (sharks)](http://www.ocearch.org/)
+
+## Characters in TV Show
+
+[find datasets]
+[to write up]
